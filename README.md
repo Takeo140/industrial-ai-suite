@@ -14,6 +14,7 @@ A set of industrial AI prototypes that completely eliminate floating-point arith
 - `Flow_Safe_Industrial_0_j24t.py` — **Flow-safe industrial runtime**: industrial runtime module for flow safety
 - `Flow_Safe_V2_0_5hyj.py` - Flow-safe runtime V2: updated flow-safety module for industrial use
 - `Flow_Safe_V3_1_1bnx.py` - Flow-safe runtime V3.1 module
+- `Handoff_Spec_2_sfhf.md` - FlowSafeKernel handoff specification document
 - `HotokuShiho.lean` — Lean 4 formal verification code for Ninomiya Sontoku's Hotoku Shiho (sincerity, diligence, moderation, yielding, and unity) (Mathlib not required)
 - `run_all.py` — Verification script that runs all six AI modules above in one go
 
