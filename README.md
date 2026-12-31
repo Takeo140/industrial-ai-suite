@@ -11,7 +11,8 @@ A set of industrial AI prototypes that completely eliminate floating-point arith
 - `04_production_scheduler.py` — **Production planning and scheduling AI**: optimizes changeover time and delivery-delay costs using local search
 - `05_maintenance_rag.py` — **Equipment diagnostics and knowledge-transfer AI (closed-domain RAG)**: searches maintenance cases with integer IDF scores and presents remediation steps with supporting evidence IDs
 - `06_edge_base_station_ai.py` — **Edge / mobile base station AI**: base-station optimization AI that autonomously controls power saving, low latency, and load balancing (discrete 64-bit version)
-- `Flow_Safe_Industrial_0_j24t.py` — **Flow-safe industrial runtime**: industrial runtime module for flow safety
+- `Flow_Safe_Ai_0_48wt.py` - FlowSafeKernel v0.1 module
+ - `Flow_Safe_Industrial_0_j24t.py` — **Flow-safe industrial runtime**: industrial runtime module for flow safety
 - `Flow_Safe_V2_0_5hyj.py` - Flow-safe runtime V2: updated flow-safety module for industrial use
 - `Flow_Safe_V3_1_1bnx.py` - Flow-safe runtime V3.1 module
 - `Handoff_Spec_2_sfhf.md` - FlowSafeKernel handoff specification document
